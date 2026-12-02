@@ -1,10 +1,8 @@
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=header&height=220&color=0:FF6A1A,50:FFC93C,100:2BFF88&text=Thyrone%20Asuncion&fontColor=17181C&fontSize=56&fontAlignY=38&desc=IT%20Student%20%7C%20Aspiring%20Developer&descAlignY=58&descSize=18&animation=fadeIn" />
-</p>
+<h1 align="center">Thyrone Asuncion</h1>
 
 <p align="center">
   <a href="https://git.io/typing-svg">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=2BFF88&center=true&vCenter=true&width=650&height=40&lines=IT+Student+%40+New+Era+University;Aspiring+Developer;Code.+Learn.+Build.+Repeat." alt="Typing animation" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=22&pause=1200&color=FFC93C&center=true&vCenter=true&width=650&height=40&lines=IT+Student+%40+New+Era+University;Aspiring+Developer;Code.+Learn.+Build.+Repeat." alt="Typing animation" />
   </a>
 </p>
 
@@ -127,8 +125,4 @@ More details and screenshots are on my [portfolio](https://thyrone-portfolio-gol
 <p align="center">
   Email: thyrone.asuncion17@gmail.com<br/>
   <i>Thanks for stopping by!</i>
-</p>
-
-<p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&section=footer&height=120&color=0:FF6A1A,50:FFC93C,100:2BFF88" />
 </p>
