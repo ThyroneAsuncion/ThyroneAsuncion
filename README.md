@@ -28,9 +28,9 @@ const thyrone = {
 };
 ```
 
-I'm a passionate aspiring developer and database management enthusiast with a natural flair for coding. I don't just write code — I craft solutions that are clean, efficient, and built to last.
+I'm a passionate aspiring developer and database management enthusiast with a natural flair for coding. I don't just write code, I craft solutions that are clean, efficient, and built to last.
 
-I thrive on tackling **complex problems** and turning them into **elegant, working solutions** — whether it's optimizing a messy database query or debugging a stubborn logic error.
+I thrive on tackling **complex problems** and turning them into **elegant, working solutions**, whether it's optimizing a messy database query or debugging a stubborn logic error.
 
 My journey in tech officially began when I took the **BS Information Technology** program at **New Era University**, but my curiosity for how things work started way before that. Every day, I'm learning, breaking things, fixing them, and becoming a better developer than I was yesterday.
 
@@ -119,15 +119,6 @@ More details and screenshots are on my [portfolio](https://thyrone-portfolio-gol
 | --- | --- | --- |
 | **NoSQL and DBaaS 101** | Cognitive Class | [View →](https://courses.cognitiveclass.ai/certificates/fb1bc51ee48e41daa96a39bdb4bc5774) |
 | **Data Analytics with AI** | SoloLearn | [View →](https://www.sololearn.com/certificates/CC-GBRIVYYK) |
-
----
-
-<h2 align="center">GitHub Stats</h2>
-
-<p align="center">
-  <img height="170" src="https://github-readme-stats.vercel.app/api?username=ThyroneAsuncion&show_icons=true&hide_border=true&bg_color=17181C&title_color=FF6A1A&icon_color=2BFF88&text_color=E6EDF3" />
-  <img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=ThyroneAsuncion&layout=compact&hide_border=true&bg_color=17181C&title_color=FF6A1A&text_color=E6EDF3" />
-</p>
 
 ---
 
